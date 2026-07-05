@@ -1,0 +1,6 @@
+{
+  "name": "Manatec Code Creator",
+  "description": "Professional ERP code creation and item matrix management system for Manatec.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
